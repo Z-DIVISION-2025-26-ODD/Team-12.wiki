@@ -38,3 +38,6 @@ PUGH CHART
 |             | Portability          | 6               | Not easily portable                         |
 |             | Use of Standard Parts| 7               | Not use standard parts completely           |
 |             | Cost                 | 9               | Reasonable price                            |
+
+5.2 SELECTED DESIGN
+<img width="1524" height="1600" alt="image" src="https://github.com/user-attachments/assets/95b62676-a803-4b70-84ac-5b4cc908b10e" />
