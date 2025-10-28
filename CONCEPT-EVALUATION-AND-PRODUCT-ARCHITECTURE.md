@@ -14,3 +14,27 @@ PUGH CHART
 | **Total**                |          | 5         | 23        | 26        | 0         |
 
 5.1 JUSTIFICATION FOR SCORE GIVEN
+# Design Evaluation Table
+
+| Design No. | Objective             | Score Allocated | Justification for the Score                 |
+|-------------|----------------------|-----------------|---------------------------------------------|
+| **1**       | Safety               | 10              | Best quality                                |
+|             | Ease of Use          | 9               | Accessible                                  |
+|             | Portability          | 9               | Very easy to carry                          |
+|             | Use of Standard Parts| 9               | Good quality                                |
+|             | Cost                 | 9               | Reasonable                                  |
+| **2**       | Safety               | 10              | Very safe                                   |
+|             | Ease of Use          | 10              | Very easily usable                          |
+|             | Portability          | 9               | It is portable                              |
+|             | Use of Standard Parts| 8               | Fine quality                                |
+|             | Cost                 | 10              | Cost effective                              |
+| **3**       | Safety               | 7               | Not completely safe                         |
+|             | Ease of Use          | 7               | It is a bit difficult to use                |
+|             | Portability          | 7               | Not so easy to carry                        |
+|             | Use of Standard Parts| 9               | Standard materials are used                 |
+|             | Cost                 | 8               | A bit costly                                |
+| **4**       | Safety               | 8               | 50% safety                                  |
+|             | Ease of Use          | 7               | Effort should be put                        |
+|             | Portability          | 6               | Not easily portable                         |
+|             | Use of Standard Parts| 7               | Not use standard parts completely           |
+|             | Cost                 | 9               | Reasonable price                            |
