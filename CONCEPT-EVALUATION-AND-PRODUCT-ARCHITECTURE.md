@@ -64,3 +64,13 @@ __PUGH CHART
 | **Data**         | ✔️               | ✔️               |
 | **Material**     | ✔️               | ✔️               |
 
+# Subsystem 2 Interaction Table
+
+| **Subsystem 2** | **Subsystem 1** | **Subsystem 3** |
+|------------------|------------------|------------------|
+| **Spatial**      | ✔️               |                  |
+| **Data**         | ✔️               | ✔️               |
+| **Material**     | ✔️               | ✔️               |
+
+
+
