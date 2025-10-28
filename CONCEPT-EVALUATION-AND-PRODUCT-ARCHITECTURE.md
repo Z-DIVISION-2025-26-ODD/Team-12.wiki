@@ -12,3 +12,5 @@ PUGH CHART
 | **Score (+)**            |          | 19        | 28        | 32        | 0         |
 | **Score (-)**            |          | 14        | 5         | 6         | 0         |
 | **Total**                |          | 5         | 23        | 26        | 0         |
+
+5.1 JUSTIFICATION FOR SCORE GIVEN
