@@ -45,6 +45,7 @@ __PUGH CHART
 5.3 PRODUCT ARCHITECTURE
 5.4 FUNCTIONAL CLUSTERING 
 <img width="646" height="376" alt="image" src="https://github.com/user-attachments/assets/fd94290c-7481-43be-a129-ba22056f5510" />
+
 5.5 SUBSYSTEM LIST
 # Activity 2.2 : Subsystem List
 
@@ -55,4 +56,11 @@ __PUGH CHART
 | 3        | Power subsystem          |
 
 5.6 INTERACTION BETWEEN SUBSYSTEMS 
+# Subsystem Interaction Table
+
+| **Subsystem 1** | **Subsystem 2** | **Subsystem 3** |
+|------------------|------------------|------------------|
+| **Spatial**      | ✔️               |                  |
+| **Data**         | ✔️               | ✔️               |
+| **Material**     | ✔️               | ✔️               |
 
