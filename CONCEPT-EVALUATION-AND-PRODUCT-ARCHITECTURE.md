@@ -46,6 +46,13 @@ __PUGH CHART
 5.4 FUNCTIONAL CLUSTERING 
 <img width="496" height="212" alt="image" src="https://github.com/user-attachments/assets/4d9a5cab-da5c-4362-8f6d-0d6f067f3dc6" />
 5.5 SUBSYSTEM LIST
-<img width="649" height="837" alt="image" src="https://github.com/user-attachments/assets/bef03041-9841-48b0-89a7-62dd07dd4131" />
+# Activity 2.2 : Subsystem List
 
+| SL. No. | Subsystem               |
+|----------|--------------------------|
+| 1        | Rain detection           |
+| 2        | Mechanical subsystem     |
+| 3        | Power subsystem          |
+
+5.6 ENTERACTION BETWEEN SUBSYSTEMS 
 
